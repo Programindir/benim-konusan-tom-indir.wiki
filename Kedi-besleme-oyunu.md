@@ -1,1 +1,2 @@
+ Kendi yavru kedini edin ve onun tamamen büyümüş bir kedi olarak ... Kendi Tom'unu büyüt: Onunla oyunlar oyna, onu sevdiği yiyeceklerle besle.
 [kedi besleme oyunu](http://www.programindir.tv/benim-konusan-tom-my-talking-tom-android/)
